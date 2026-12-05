@@ -1,5 +1,5 @@
 <body>
-    <!-- A1-B2-25-Mohammad Uzaif Quazi -->
+    <!-- A1-B2 -->
     <header>
         <div class="logo">🐝 BargainBee</div>
         <p>Find the best price near you!</p>
